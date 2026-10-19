@@ -19,7 +19,7 @@ export const PRODUCT = {
    */
   id: 'strapi-remote-backup-pro',
   name: 'Strapi Remote Backup Pro',
-  version: '0.1.0',
+  version: '0.1.1',
 
   author: {
     name: 'Ejaz Hussain Arain',

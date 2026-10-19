@@ -18,3 +18,10 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Dependencies moved to their latest majors, including zod 4. The contract
   JSON Schemas are now emitted by zod's own `z.toJSONSchema`, replacing
   `zod-to-json-schema`.
+
+## [0.1.1] - 2026-10-20
+
+### Changed
+- The engine is on npm as `@tech-style/strapi-remote-backup-pro` (0.1.0 was its
+  first release there, on 2026-10-16).
+- The README shows the introduction video.
