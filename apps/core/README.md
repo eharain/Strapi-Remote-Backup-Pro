@@ -17,6 +17,12 @@ S3, Azure Blob, Google Drive, Dropbox, OneDrive, SFTP, or FTP.
 Restore is selective: choose content types, choose records, choose how deep to
 follow relations. The plan is always shown before anything is written.
 
+## Video
+
+[![Strapi Remote Backup Pro: back up Strapi without installing a plugin, in development](https://raw.githubusercontent.com/eharain/Strapi-Remote-Backup-Pro/main/docs/media/video-thumbnail.jpg)](https://www.youtube.com/watch?v=6UyMFLHwxAU)
+
+A 0:52 introduction on YouTube, with English captions.
+
 ## Why no plugin
 
 Installing a plugin means adding a dependency to someone's CMS and redeploying it.
