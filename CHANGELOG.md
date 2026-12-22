@@ -18,6 +18,8 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Dependencies moved to their latest majors, including zod 4. The contract
   JSON Schemas are now emitted by zod's own `z.toJSONSchema`, replacing
   `zod-to-json-schema`.
+- Checked against two running Strapi 5.67.0 instances with the round-trip
+  integration tests.
 
 ## [0.1.1] - 2026-10-20
 
